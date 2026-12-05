@@ -15,6 +15,10 @@ on an unbounded two-dimensional discrete lattice, combining
 mathematical modeling, computational simulation and
 interactive scientific visualization.
 
+## Simulation Preview
+
+![Game of Life](https://raw.githubusercontent.com/profmiguelfrei-pixel/cellular-automata-simulator/main/game_of_life_2d/game_of_life_2d.gif)
+
 ## Mathematical Background
 
 Conway's Game of Life is a two-dimensional cellular
