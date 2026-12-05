@@ -17,7 +17,11 @@ interactive scientific visualization.
 
 ## Simulation Preview
 
-![Game of Life](https://raw.githubusercontent.com/profmiguelfrei-pixel/cellular-automata-simulator/main/game_of_life_2d/game_of_life_2d.gif)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/profmiguelfrei-pixel/cellular-automata-simulator/main/game_of_life_2d/game_of_life_2d.gif"
+       width="800"
+       alt="Conway's Game of Life 2D Simulation">
+</p>
 
 ## Mathematical Background
 
