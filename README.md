@@ -11,7 +11,7 @@ Python simulations of cellular automata and discrete dynamical systems.
 </p>
 
 <p align="center">
-  <img src="./conway-game-of-life./wolfram_regra_030_t97_20261205_182716.png"
+  <img src="./elementary-cellular-automata./wolfram_regra_030_t97_20261205_182716.png"
        alt="Wolfram Rule 30"
        width="80%">
 </p>
