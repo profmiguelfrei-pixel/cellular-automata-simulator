@@ -18,6 +18,7 @@ This project explores the evolution of one-dimensional discrete dynamical system
 <p align="center">
   <em>Wolfram Rule 30 — Spatiotemporal evolution.</em>
 </p>
+
 ## Features
 
 - Simulation of all 256 elementary cellular automata.
