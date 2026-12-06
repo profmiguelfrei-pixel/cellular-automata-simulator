@@ -1,5 +1,8 @@
 # Wolfram Elementary Cellular Automata — 1D Simulator
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pygame](https://img.shields.io/badge/Pygame-008000?style=for-the-badge)
+![Mathematics](https://img.shields.io/badge/Mathematics-000000?style=for-the-badge)
 
 ## Overview
 
