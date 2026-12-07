@@ -155,7 +155,7 @@ git clone https://github.com/profmiguelfrei-pixel/cellular-automata-simulator.gi
 Navigate to the project directory:
 
 ```bash
-cd cellular-automata-simulator/elementary-cellular-automata
+cd cellular-automata-simulator/wolfram-cellular-automata-laboratory
 ```
 
 Launch the simulator:
