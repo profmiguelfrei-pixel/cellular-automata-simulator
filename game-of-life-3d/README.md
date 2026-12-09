@@ -14,6 +14,14 @@ Unlike the traditional two-dimensional Conway's Game of Life, this simulator ope
 
 The simulation uses a sparse representation of active cells, allowing configurations to evolve without predefined spatial boundaries.
 
+## Simulation Preview
+
+<p align="center">
+  <img src="./game-of-life-3d.gif"
+       alt="Spatiotemporal evolution with periodic orbit."
+       width="80%">
+</p>
+
 ## Mathematical Framework
 
 The configuration space is defined by
