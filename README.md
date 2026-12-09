@@ -2,7 +2,7 @@
 Python simulations of cellular automata and discrete dynamical systems.
 
 <p align="center">
-  <img src="./game_of_life_3d/game_of_life_3d.gif"
+  <img src="./game-of-life-3d/game-of-life-3d.gif"
        width="800"
        alt="3d evolution">
 </p>
