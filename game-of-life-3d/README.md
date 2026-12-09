@@ -21,6 +21,9 @@ The simulation uses a sparse representation of active cells, allowing configurat
        alt="Spatiotemporal evolution with periodic orbit."
        width="80%">
 </p>
+<p align="center">
+  <em>Evolution with a periodic orbit.</em>
+</p>
 
 ## Mathematical Framework
 
