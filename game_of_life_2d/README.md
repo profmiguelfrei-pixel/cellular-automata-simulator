@@ -22,6 +22,9 @@ interactive scientific visualization.
        width="800"
        alt="Conway's Game of Life 2D Simulation">
 </p>
+<p align="center">
+  <em>Evolution with a periodic orbit.</em>
+</p>
 
 ## Mathematical Background
 
